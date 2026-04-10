@@ -1,0 +1,74 @@
+{
+  "lang": "es-MX",
+  "dir": "ltr",
+  "nav": {
+    "dashboard": "Dashboard",
+    "search": "Buscar profesionales",
+    "projects": "Mis proyectos",
+    "messages": "Mensajes",
+    "analytics": "Analytics",
+    "settings": "Configuración",
+    "community": "Comunidad",
+    "leadership": "Liderazgo",
+    "techTransfer": "Transferencia tecnológica",
+    "investors": "Inversionistas",
+    "institutions": "Instituciones"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "send": "Enviar",
+    "search": "Buscar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "finish": "Finalizar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "download": "Descargar",
+    "upload": "Subir",
+    "logout": "Cerrar sesión",
+    "profile": "Perfil",
+    "verify": "Verificar",
+    "feedback": "Retroalimentación",
+    "match": "Match",
+    "greeting": "Bienvenida"
+  },
+  "matching": {
+    "title": "Motor de matching IA",
+    "topMatches": "Top matches IA",
+    "score": "Score de compatibilidad",
+    "explanation": "¿Por qué este match?",
+    "contact": "Contactar",
+    "reject": "No es el perfil",
+    "hire": "Contratar"
+  },
+  "projects": {
+    "new": "+ Nuevo proyecto",
+    "active": "Proyectos activos",
+    "status": {
+      "draft": "Borrador",
+      "active": "Activo",
+      "in_progress": "En progreso",
+      "completed": "Completado",
+      "cancelled": "Cancelado"
+    }
+  },
+  "payments": {
+    "escrow": "Fondos en escrow",
+    "release": "Liberar fondos",
+    "commission": "Comisión VIOKO (2%)",
+    "currency": "Moneda"
+  },
+  "kyc": {
+    "title": "Verificación KYC",
+    "pending": "Pendiente",
+    "inReview": "En revisión",
+    "approved": "Aprobado",
+    "rejected": "Rechazado"
+  }
+}

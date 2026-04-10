@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "nav": {
+    "dashboard": "Dashboard",
+    "search": "Search professionals",
+    "projects": "My projects",
+    "messages": "Messages",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "community": "Community",
+    "leadership": "Leadership",
+    "techTransfer": "Technology transfer",
+    "investors": "Investors",
+    "institutions": "Institutions"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "send": "Send",
+    "search": "Search",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "logout": "Log out",
+    "profile": "Profile",
+    "verify": "Verify",
+    "feedback": "Feedback",
+    "match": "Match",
+    "greeting": "Welcome"
+  },
+  "matching": {
+    "title": "AI Matching Engine",
+    "topMatches": "Top AI matches",
+    "score": "Compatibility score",
+    "explanation": "Why this match?",
+    "contact": "Contact",
+    "reject": "Not the right profile",
+    "hire": "Hire"
+  },
+  "projects": {
+    "new": "+ New project",
+    "active": "Active projects",
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "payments": {
+    "escrow": "Funds in escrow",
+    "release": "Release funds",
+    "commission": "VIOKO commission (2%)",
+    "currency": "Currency"
+  },
+  "kyc": {
+    "title": "KYC Verification",
+    "pending": "Pending",
+    "inReview": "In review",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  }
+}

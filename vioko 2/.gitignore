@@ -1,0 +1,27 @@
+# Variables de entorno — NUNCA a GitHub
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Dependencias
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/settings.json
+.idea/
